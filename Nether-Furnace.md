@@ -8,4 +8,4 @@ Importantly it does not increase the speed at which it burns fuel and therefore 
     Nether Brick   Furnace        Nether Brick  
     Nether Brick   Nether Brick   Nether Brick  
 
-Hint : Nether Brick can be easily crafted using Netherrack and Soulsand in a [Smelter](smelter_fueled)
+Hint : Nether Brick can be easily crafted using Netherrack and Soulsand in a [Smelter](Fueled-Smelter)
