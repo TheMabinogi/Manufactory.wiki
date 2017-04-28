@@ -16,5 +16,5 @@ Requires Iron and Redstone
 1. Travel to the Nether
 Requires Obsidian and Flint and Tinder
 2. Craft [Hardened Glass](Hardened-Glass) using a [Smelter](Fueled-Smelter)
-Requires Glass and Quartz
+Requires Glass and Quartz  
 **Unlocks ability to craft advanced machinery**
