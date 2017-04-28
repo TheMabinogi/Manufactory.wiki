@@ -5,8 +5,8 @@ This machine requires Energy in order to function.
 
 ### Crafting Recipe
                      Fueled Smelter
-    Flint            Basic Machine Frame      Flint  
-    Conductive Iron  Redstone Circuit         Conductive Iron
+    Flint            Machine Frame            Flint  
+    Conductive Iron  Heavy Pressure Plate     Conductive Iron
 
 ### Recipes
 **Mod Specific**
