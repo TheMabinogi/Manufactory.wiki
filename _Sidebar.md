@@ -8,8 +8,8 @@
 * [Advanced Machine Frame](Advanced-Machine-Frame)
 
 **Machines**
+* [Smelter](Fueled-Smelter)
 * [Nether Furnace](Nether-Furnace)
-* [Fueled Smelter](Fueled-Smelter)
 * [Nether Smelter](Nether-Smelter)
 * [Powered Furnace](Furnace)
 * [Powered Smelter](Smelter)
