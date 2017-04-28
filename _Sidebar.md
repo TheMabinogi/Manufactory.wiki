@@ -1,7 +1,13 @@
 **Overview**
-* [Manual](Manual)  
-* [Walkthrough](Walkthrough)  
+* [Manual](Manual)
+* [Walkthrough](Walkthrough)
 
-**Blocks**  
+**Blocks**
+* [Nether Furnace](Nether-Furnace)
+* [Fueled Smelter](Fueled-Smelter)
+* [Nether Smelter](Nether-Smelter)
 
-**Machines**  
+**Machines**
+* [Furnace](Furnace)
+* [Smelter](Smelter)
+* [Pulverizer](Pulverizer)
