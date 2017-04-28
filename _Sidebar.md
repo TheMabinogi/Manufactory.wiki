@@ -2,12 +2,15 @@
 * [Manual](Manual)
 * [Walkthrough](Walkthrough)
 
-**Blocks**
+**Resources**
+* [Conductive Ingot](Conductive-Ingot)
+* [Machine Frame](Machine-Frame)
+* [Advanced Machine Frame](Advanced-Machine-Frame)
+
+**Machines**
 * [Nether Furnace](Nether-Furnace)
 * [Fueled Smelter](Fueled-Smelter)
 * [Nether Smelter](Nether-Smelter)
-
-**Machines**
-* [Furnace](Furnace)
-* [Smelter](Smelter)
+* [Powered Furnace](Furnace)
+* [Powered Smelter](Smelter)
 * [Pulverizer](Pulverizer)
