@@ -1,4 +1,4 @@
-**Overview**  
+**Overview**
 * [Manual](Manual)  
 * [Walkthrough](Walkthrough)  
 
