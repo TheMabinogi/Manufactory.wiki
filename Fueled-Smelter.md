@@ -9,14 +9,4 @@ This fueled version requires fuel similar to a vanilla furnace.
     Stone       Stone       Stone
 
 ### Recipes
-**Mod Specific**
-
-    1 Stone          +     1 Sand             ->     1 Stone Brick
-    1 Netherrack     +     1 Soul Sand        ->     1 Nether Brick
-
-    1 Iron Ingot     +     1 Redstone Dust    ->     1 Conductive Iron  
-
-**Compatibility**
-
-    1 Copper Ingot   +     1 Tin Ingot        ->     1 Bronze Ingot  
-    1 Silver Ingot   +     1 Gold Ingot       ->     1 Electrum Ingot
+The [Powered Smelter](Smelter) page has a list of valid recipes.
