@@ -1,5 +1,3 @@
-## Contents
-
 ### Walkthrough
 A detailed description of how to advance through this mod is provided [here](walkthrough)
 
