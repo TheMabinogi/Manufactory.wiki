@@ -5,11 +5,11 @@ A detailed description of how to advance through this mod is provided [here](wal
 * 
 
 ### Blocks
-* [Nether Furnace](furnace_nether) : Improved version of the vanilla furnace with increased speed
-* [Fueled Smelter](smelter_fueled) : Takes two inputs to produce an output, runs on furnace fuel
-* [Nether Smelter](smelter_nether) : Improved version of the smelter with increased speed
+* [Nether Furnace](Nether Furnace) : Improved version of the vanilla furnace with increased speed
+* [Fueled Smelter](Fueled Smelter) : Takes two inputs to produce an output, runs on furnace fuel
+* [Nether Smelter](Nether Smelter) : Improved version of the smelter with increased speed
 
 ### Powered Machines
-* [Furnace](furnace) : Takes a single input to produce an output, uses vanilla furnace recipes
-* [Smelter](smelter) : Takes two inputs to produce an output, useful for combining metals
-* [Pulverizer](pulverizer) : Takes a single input to produce an output, used in Ore duplication
+* [Furnace](Furnace) : Takes a single input to produce an output, uses vanilla furnace recipes
+* [Smelter](Smelter) : Takes two inputs to produce an output, useful for combining metals
+* [Pulverizer](Pulverizer) : Takes a single input to produce an output, used in Ore duplication
